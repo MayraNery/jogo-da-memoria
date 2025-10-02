@@ -1,0 +1,59 @@
+body {
+    background: #000014;
+    
+}
+
+h1 {
+  color: #FFF;
+-webkit-text-stroke-width: 4px;
+-webkit-text-stroke-color: #8958FF;
+font-family: "Jolly Lodger";
+font-size: 96px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+display: flex;
+align-items: center;
+justify-content: center;
+padding-top: 80px;
+fo
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(6, 100px);
+    gap: 15px;
+    justify-content: center;
+    margin: auto;
+}
+
+.card {
+    
+    width: 100px;
+    height: 120px; 
+    border-radius: 12px;
+    background: #FFE3BD;
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+}
+
+.card img {
+    max-width: 90%;
+    max-height: 90%;
+}
+
+.cardroxo{
+background-color: #8958FF;
+display: flex;
+justify-content: center;
+align-items: center;
+color: #FFF;
+color: #FFF;
+text-align: center;
+font-family: "Jolly Lodger";
+ border-radius: 12px;
+font-size: 35px;
+
+
+}
